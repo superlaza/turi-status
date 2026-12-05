@@ -1,55 +1,55 @@
 {
   "Calendly": {
-    "checked_at": "2026-12-05T01:14:40.113398+00:00",
+    "checked_at": "2026-12-05T09:13:59.402675+00:00",
     "code": 200,
     "description": "All Systems Operational",
     "indicator": "none",
     "url": "https://www.calendlystatus.com/api/v2/summary.json"
   },
   "Clerk": {
-    "checked_at": "2026-12-05T01:14:39.826730+00:00",
+    "checked_at": "2026-12-05T09:13:59.165038+00:00",
     "code": 200,
     "description": "All Systems Operational",
     "indicator": "none",
     "url": "https://status.clerk.com/api/v2/summary.json"
   },
   "Cloudflare": {
-    "checked_at": "2026-12-05T01:14:39.339265+00:00",
+    "checked_at": "2026-12-05T09:13:58.701169+00:00",
     "code": 200,
     "description": "Partially Degraded Service",
     "indicator": "minor",
     "url": "https://www.cloudflarestatus.com/api/v2/summary.json"
   },
   "GitHub": {
-    "checked_at": "2026-12-05T01:14:40.157930+00:00",
+    "checked_at": "2026-12-05T09:13:59.490360+00:00",
     "code": 200,
     "description": "All Systems Operational",
     "indicator": "none",
     "url": "https://www.githubstatus.com/api/v2/summary.json"
   },
   "Google Cloud": {
-    "checked_at": "2026-12-05T01:14:40.312236+00:00",
+    "checked_at": "2026-12-05T09:13:59.527073+00:00",
     "code": 200,
     "description": "All services normal",
     "indicator": "none",
     "url": "https://status.cloud.google.com/incidents.json"
   },
   "ManyChat": {
-    "checked_at": "2026-12-05T01:14:40.594914+00:00",
+    "checked_at": "2026-12-05T09:13:59.718778+00:00",
     "code": 200,
     "description": "Status page reachable",
     "indicator": "none",
     "url": "https://status.manychat.com"
   },
   "OpenAI": {
-    "checked_at": "2026-12-05T01:14:39.525147+00:00",
+    "checked_at": "2026-12-05T09:13:58.895892+00:00",
     "code": 200,
     "description": "Partial System Degradation",
     "indicator": "minor",
     "url": "https://status.openai.com/api/v2/summary.json"
   },
   "Railway": {
-    "checked_at": "2026-12-05T01:14:40.415411+00:00",
+    "checked_at": "2026-12-05T09:13:59.574919+00:00",
     "code": 200,
     "description": "Status page reachable",
     "indicator": "none",
