@@ -1,55 +1,55 @@
 {
   "Calendly": {
-    "checked_at": "2026-12-30T10:29:07.694546+00:00",
+    "checked_at": "2026-12-30T21:13:20.809765+00:00",
     "code": 200,
     "description": "All Systems Operational",
     "indicator": "none",
     "url": "https://www.calendlystatus.com/api/v2/summary.json"
   },
   "Clerk": {
-    "checked_at": "2026-12-30T10:29:07.388618+00:00",
+    "checked_at": "2026-12-30T21:13:20.473603+00:00",
     "code": 200,
     "description": "All Systems Operational",
     "indicator": "none",
     "url": "https://status.clerk.com/api/v2/summary.json"
   },
   "Cloudflare": {
-    "checked_at": "2026-12-30T10:29:06.900744+00:00",
+    "checked_at": "2026-12-30T21:13:19.800177+00:00",
     "code": 200,
     "description": "Partially Degraded Service",
     "indicator": "minor",
     "url": "https://www.cloudflarestatus.com/api/v2/summary.json"
   },
   "GitHub": {
-    "checked_at": "2026-12-30T10:29:07.783028+00:00",
+    "checked_at": "2026-12-30T21:13:20.886704+00:00",
     "code": 200,
-    "description": "All Systems Operational",
-    "indicator": "none",
+    "description": "Partially Degraded Service",
+    "indicator": "minor",
     "url": "https://www.githubstatus.com/api/v2/summary.json"
   },
   "Google Cloud": {
-    "checked_at": "2026-12-30T10:29:07.847222+00:00",
+    "checked_at": "2026-12-30T21:13:20.987306+00:00",
     "code": 200,
     "description": "All services normal",
     "indicator": "none",
     "url": "https://status.cloud.google.com/incidents.json"
   },
   "ManyChat": {
-    "checked_at": "2026-12-30T10:29:08.093272+00:00",
+    "checked_at": "2026-12-30T21:13:21.256558+00:00",
     "code": 200,
     "description": "Status page reachable",
     "indicator": "none",
     "url": "https://status.manychat.com"
   },
   "OpenAI": {
-    "checked_at": "2026-12-30T10:29:07.071841+00:00",
+    "checked_at": "2026-12-30T21:13:19.976538+00:00",
     "code": 200,
     "description": "All Systems Operational",
     "indicator": "none",
     "url": "https://status.openai.com/api/v2/summary.json"
   },
   "Railway": {
-    "checked_at": "2026-12-30T10:29:07.923251+00:00",
+    "checked_at": "2026-12-30T21:13:21.084499+00:00",
     "code": 200,
     "description": "Status page reachable",
     "indicator": "none",
